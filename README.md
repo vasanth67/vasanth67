@@ -88,9 +88,6 @@ demo any of them live. I will absolutely enjoy showing off.</sub>
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vasanth67&layout=compact&hide_border=true&bg_color=0a0505&title_color=ff2d2d&text_color=d4d4d4" height="165" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vasanth67&bg_color=0a0505&color=d4d4d4&line=ff2d2d&point=e5e5e5&area=true&hide_border=true" width="100%" />
-</p>
 
 ## 📡 Contact the creator (while you still can)
 

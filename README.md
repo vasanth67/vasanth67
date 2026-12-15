@@ -94,5 +94,9 @@ demo any of them live. I will absolutely enjoy showing off.</sub>
 Hiring for a full-time developer role in Bangalore, Chennai or Coimbatore? I'm available.
 Got an odd idea that probably can't be built? I'm even more available.
 
+<p>
+  <a href="https://www.linkedin.com/in/vasanth-rithik"><img src="https://img.shields.io/badge/LinkedIn-0a0505?style=for-the-badge&logo=linkedin&logoColor=ff2d2d" alt="LinkedIn" /></a>
+</p>
+
 
 <p align="center"><sub><code>// connection terminated · PRAVIX is watching</code></sub></p>
